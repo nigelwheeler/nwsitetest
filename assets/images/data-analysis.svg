@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" role="img" aria-labelledby="title desc">
+  <title id="title">Data clean-up and analysis illustration</title>
+  <desc id="desc">A tidy set of environmental charts over a soft green field pattern.</desc>
+  <rect width="900" height="560" fill="#e5ece5"/>
+  <path d="M0 383c151-70 267-49 399 5 140 57 272 47 501-39v211H0z" fill="#c1d0b4"/>
+  <path d="M0 452c171-51 289-17 422 25s272 38 478-24v107H0z" fill="#94ad8c"/>
+  <g fill="none" stroke="#f6f5eb" stroke-width="3" opacity=".8">
+    <path d="M0 417c165-68 275-37 414 17s274 48 486-31"/>
+    <path d="M0 436c169-58 281-27 416 17s279 43 484-23"/>
+  </g>
+  <rect x="115" y="77" width="670" height="342" rx="22" fill="#fffdf6" stroke="#d1d8cc" stroke-width="4"/>
+  <path d="M166 135h236" stroke="#50675a" stroke-width="12" stroke-linecap="round"/>
+  <path d="M166 163h140" stroke="#c3cdbf" stroke-width="6" stroke-linecap="round"/>
+  <path d="M163 351h570M163 202v149" fill="none" stroke="#dce1d7" stroke-width="3"/>
+  <g fill="#9bb894">
+    <rect x="202" y="296" width="48" height="55" rx="5"/>
+    <rect x="278" y="260" width="48" height="91" rx="5"/>
+    <rect x="354" y="277" width="48" height="74" rx="5"/>
+    <rect x="430" y="228" width="48" height="123" rx="5"/>
+  </g>
+  <path d="M522 321c39-62 65-44 98-78s48-30 91-63" fill="none" stroke="#bb7556" stroke-width="8" stroke-linecap="round"/>
+  <g fill="#fffdf6" stroke="#bb7556" stroke-width="6">
+    <circle cx="522" cy="321" r="9"/><circle cx="620" cy="243" r="9"/><circle cx="711" cy="180" r="9"/>
+  </g>
+  <circle cx="710" cy="130" r="17" fill="#e1eadc"/>
+</svg>

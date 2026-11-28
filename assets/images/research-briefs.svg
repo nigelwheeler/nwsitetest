@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" role="img" aria-labelledby="title desc">
+  <title id="title">Research and evidence illustration</title>
+  <desc id="desc">An open field notebook with a growing leaf, research notes and a magnifying glass.</desc>
+  <rect width="900" height="560" fill="#f0e9d9"/>
+  <circle cx="742" cy="123" r="98" fill="#e3c9a6" opacity=".55"/>
+  <path d="M0 420c174-93 281-30 426 24s283 18 474-58v174H0z" fill="#c5d5b9"/>
+  <path d="M105 121c111-36 210-22 319 36v293c-111-57-208-71-319-35z" fill="#fffdf5" stroke="#c7c9b8" stroke-width="5"/>
+  <path d="M424 157c102-59 213-71 319-37v294c-111-36-213-23-319 36z" fill="#f8f5e9" stroke="#c7c9b8" stroke-width="5"/>
+  <path d="M424 157v293" stroke="#d3d4c6" stroke-width="5"/>
+  <g stroke="#c5cabb" stroke-width="3">
+    <path d="M151 191h219M151 224h191M151 257h215M151 290h174M151 323h210"/>
+    <path d="M478 202h203M478 235h219M478 268h185M478 301h210M478 334h174"/>
+  </g>
+  <g fill="none" stroke="#62826a" stroke-width="8" stroke-linecap="round">
+    <path d="M284 405c7-62 28-110 74-148"/>
+    <path d="M316 328c-50 1-77-22-81-59 43-3 72 15 81 59z" fill="#a8bf9a"/>
+    <path d="M349 285c2-42 26-67 65-69 1 38-20 62-65 69z" fill="#93ad83"/>
+  </g>
+  <g transform="translate(700 394)">
+    <circle r="69" fill="#e4b98e" stroke="#37624d" stroke-width="10"/>
+    <circle r="45" fill="#f6eee0" opacity=".72"/>
+    <path d="m49 51 84 85" stroke="#37624d" stroke-width="20" stroke-linecap="round"/>
+  </g>
+</svg>

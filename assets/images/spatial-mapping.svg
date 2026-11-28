@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" role="img" aria-labelledby="title desc">
+  <title id="title">Spatial mapping illustration</title>
+  <desc id="desc">A stylised map of green parcels with a winding path and a location marker.</desc>
+  <rect width="900" height="560" fill="#e7eee5"/>
+  <path d="M0 0h900v185L733 225 555 166 381 225 190 153 0 206z" fill="#d8e4d1"/>
+  <path d="m0 206 190-53 191 72-41 159L0 420z" fill="#a8bf9a"/>
+  <path d="m381 225 174-59 178 59-42 173-351-14z" fill="#c6d5aa"/>
+  <path d="m733 225 167-40v375H691l-42-162z" fill="#8dab85"/>
+  <path d="M0 420 340 384l351 14 209-15v152H0z" fill="#d9e3ce"/>
+  <g fill="none" stroke="#f8f6e9" stroke-width="5">
+    <path d="m190 153-41 257"/><path d="m381 225-41 159"/><path d="m555 166-16 229"/>
+    <path d="m733 225-42 173"/><path d="M0 206 900 185"/><path d="M0 420 900 383"/>
+  </g>
+  <g fill="none" stroke="#6b8c75" stroke-width="2" opacity=".5">
+    <path d="M72 286c70-35 119-35 185-3s111 34 169 4"/>
+    <path d="M85 310c66-32 119-32 182-2s111 31 166 4"/>
+    <path d="M548 284c64-28 113-25 168 5s105 28 159-2"/>
+    <path d="M554 309c62-27 111-24 164 5s104 27 153-1"/>
+  </g>
+  <path d="M90 500c95-75 151-2 245-60 92-56 99-160 192-174 75-12 103 38 183-11" fill="none" stroke="#f5eee0" stroke-width="15" stroke-linecap="round"/>
+  <path d="M90 500c95-75 151-2 245-60 92-56 99-160 192-174 75-12 103 38 183-11" fill="none" stroke="#bd8b69" stroke-width="3" stroke-linecap="round" stroke-dasharray="9 10"/>
+  <g transform="translate(704 226)">
+    <path d="M0-62c-34 0-61 27-61 61 0 44 61 105 61 105S61 43 61-1C61-35 34-62 0-62z" fill="#37624d"/>
+    <circle cy="-1" r="21" fill="#f7f6f0"/>
+    <circle cy="-1" r="8" fill="#bb7556"/>
+  </g>
+</svg>
