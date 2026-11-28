@@ -2,7 +2,7 @@ title: Wheeler Land and Research
 tagline: Spatial Data, Research & Horticultural Sustainability
 description: Practical horticultural sustainability, spatial and environmental data analysis, and research synthesis by Nigel Wheeler.
 url: ""
-baseurl: ""
+baseurl: "/nwsitetest"
 
 markdown: kramdown
 theme: minima

@@ -9,7 +9,7 @@ Install Ruby with Devkit using [RubyInstaller for Windows](https://rubyinstaller
 ```powershell
 gem install bundler
 bundle install
-bundle exec jekyll serve --livereload
+bundle exec jekyll serve --baseurl= --livereload
 ```
 
 Open the local URL printed by Jekyll, usually `http://127.0.0.1:4000`. The development server rebuilds the site when files change. Stop it with `Ctrl+C`.
