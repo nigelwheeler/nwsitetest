@@ -1,10 +1,16 @@
 title: Wheeler Environmental Horticulture Research & Analysis
 tagline: Environmental Horticulture Research & Analysis
 description: Environmental horticulture research, spatial and environmental data analysis, and comparative evidence synthesis by Nigel Wheeler.
-url: "http://127.0.0.1:4000"
+url: "https://nigelwheeler.github.io"
 baseurl: "/nwsitetest"
 
 markdown: kramdown
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor
 
 collections:
   projects:
