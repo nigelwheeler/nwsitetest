@@ -5,92 +5,63 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>{% if page.title %}{{ page.title }} | {% endif %}{{ site.title }}</title>
   <meta name="description" content="{{ page.description | default: site.description }}">
-  <script>
-    (function () {
-      try {
-        var saved = window.localStorage.getItem("nw_custom_styling_enabled");
-        var enabled = saved === "true";
-        document.documentElement.classList.toggle("nw-custom-style-active", enabled);
-      } catch (e) {
-        document.documentElement.classList.remove("nw-custom-style-active");
-      }
-    })();
-  </script>
-  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
-  <link rel="stylesheet" href="{{ '/assets/css/custom.css' | relative_url }}">
+  <meta name="theme-color" content="#183c30">
+  <link rel="canonical" href="{{ page.url | replace: 'index.html', '' | absolute_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
 </head>
 <body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
   <header class="site-header">
     <div class="wrap header-inner">
-      <a class="brand-link" href="{{ '/' | relative_url }}">
-        <img
-          src="{{ '/assets/images/wheelerenv_logo_sage.webp' | relative_url }}"
-          data-logo-default="{{ '/assets/images/wheelerenv_logo_sage.webp' | relative_url }}"
-          data-logo-custom="{{ '/assets/images/wheelerenv_logo_green.webp' | relative_url }}"
-          alt="{{ site.title }}"
-          class="brand-logo"
-        >
+      <a class="brand-link" href="{{ '/' | relative_url }}" aria-label="Nigel Wheeler home">
+        <img src="{{ '/assets/images/logo-nigel-wheeler.svg' | relative_url }}" alt="" class="brand-logo" width="420" height="84">
       </a>
-      <nav class="site-nav" aria-label="Main navigation">
-        <a href="{{ '/' | relative_url }}"{% if page.url == '/' %} class="active"{% endif %}>Home</a>
-        <a href="{{ '/services/' | relative_url }}"{% if page.url == '/services/' %} class="active"{% endif %}>Services</a>
-        <a href="{{ '/projects/' | relative_url }}"{% if page.url contains '/projects' %} class="active"{% endif %}>Projects</a>
-        <a href="{{ '/about/' | relative_url }}"{% if page.url == '/about/' %} class="active"{% endif %}>About</a>
-        <a href="{{ '/contact/' | relative_url }}"{% if page.url == '/contact/' %} class="active"{% endif %}>Contact</a>
-      </nav>
-      <button
-        type="button"
-        id="nw-style-toggle"
-        class="style-toggle-btn"
-        role="switch"
-        aria-checked="false"
-      >Custom Styling: OFF</button>
+      <details class="nav-disclosure">
+        <summary class="menu-toggle"><span class="menu-icon" aria-hidden="true"></span><span>Menu</span></summary>
+        <nav class="site-nav" aria-label="Main navigation">
+          <a href="{{ '/' | relative_url }}"{% if page.url == '/' %} class="active" aria-current="page"{% endif %}>Home</a>
+          <a href="{{ '/consultancy/' | relative_url }}"{% if page.url contains '/consultancy' or page.url contains '/services' or page.url contains '/projects' %} class="active" aria-current="page"{% endif %}>Research &amp; consultancy</a>
+          <a href="{{ '/gardening/' | relative_url }}"{% if page.url contains '/gardening' %} class="active" aria-current="page"{% endif %}>Gardening</a>
+          <a href="{{ '/publications/' | relative_url }}"{% if page.url contains '/publications' %} class="active" aria-current="page"{% endif %}>Publications</a>
+          <a href="{{ '/about/' | relative_url }}"{% if page.url == '/about/' %} class="active" aria-current="page"{% endif %}>About</a>
+          <a href="{{ '/contact/' | relative_url }}"{% if page.url == '/contact/' %} class="active" aria-current="page"{% endif %}>Contact</a>
+        </nav>
+      </details>
     </div>
   </header>
 
-  {% if page.layout == 'home' %}
-  <section class="hero-banner">
-    <div class="wrap">
-      <span class="hero-kicker">Environmental Horticulture Research &amp; Analysis</span>
-      <h1>{{ page.hero_title | default: site.title }}</h1>
-      <p class="hero-subtitle">{{ page.hero_subtitle | default: site.description }}</p>
-      <div class="btn-row">
-        <a class="btn btn-primary" href="{{ '/services/' | relative_url }}">Match Your Situation to a Service</a>
-        <a class="btn btn-secondary" href="{{ '/projects/' | relative_url }}">Explore Projects &amp; Maps</a>
-      </div>
-    </div>
-  </section>
-  {% endif %}
-
-  <main class="page-content">
-    <div class="wrap">
-      {% unless page.layout == 'home' %}
+  <main id="main-content" class="page-content{% if page.layout == 'home' %} page-content-home{% endif %}">
+    {% if page.layout == 'home' %}
+      {{ content }}
+    {% else %}
+      <div class="wrap">
         {% include breadcrumbs.html %}
-        <div class="page-header-banner">
+        <header class="page-header-banner">
           {% if page.eyebrow %}<span class="page-header-eyebrow">{{ page.eyebrow }}</span>{% endif %}
           <h1>{{ page.title }}</h1>
           {% if page.subtitle %}<p class="page-lead">{{ page.subtitle }}</p>{% endif %}
-        </div>
-      {% endunless %}
-
-      {{ content }}
-    </div>
+        </header>
+        {{ content }}
+      </div>
+    {% endif %}
   </main>
 
   <footer class="site-footer">
     <div class="wrap footer-inner">
-      <div>
-        <strong>{{ site.title }}</strong> &mdash; Nigel Wheeler
+      <div class="footer-brand">
+        <strong>Nigel Wheeler</strong>
+        <span>Independent horticulture, research &amp; analysis</span>
       </div>
-      <div>
-        <a href="{{ '/about/' | relative_url }}">About</a> &middot;
-        <a href="{{ '/services/' | relative_url }}">Services</a> &middot;
-        <a href="{{ '/projects/' | relative_url }}">Projects</a> &middot;
+      <div class="footer-links">
+        <a href="{{ '/consultancy/' | relative_url }}">Consultancy</a>
+        <a href="{{ '/gardening/' | relative_url }}">Gardening</a>
+        <a href="{{ '/publications/' | relative_url }}">Publications</a>
+        <a href="{{ '/about/' | relative_url }}">About</a>
         <a href="{{ '/contact/' | relative_url }}">Contact</a>
       </div>
+      <small class="footer-note">&copy; {{ site.time | date: "%Y" }} Nigel Wheeler</small>
     </div>
   </footer>
-
-  <script src="{{ '/assets/js/style-toggle.js' | relative_url }}"></script>
 </body>
 </html>

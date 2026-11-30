@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 360" fill="none" role="img" aria-labelledby="title">
+  <title id="title">Illustration of a research notebook and botanical notes</title>
+  <rect x="126" y="34" width="268" height="294" rx="4" fill="#fffefa" stroke="#cbd7ca" stroke-width="2"/>
+  <path d="M154 34v294" stroke="#d9e0d6" stroke-width="2"/>
+  <path d="M138 83h12m-12 28h12m-12 28h12m-12 28h12m-12 28h12m-12 28h12m-12 28h12m-12 28h12" stroke="#a7bba7" stroke-width="2"/>
+  <text x="177" y="93" fill="#68866f" font-family="Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="2">FIELD NOTES</text>
+  <path d="M177 111h171" stroke="#d9e0d6" stroke-width="2"/>
+  <text x="177" y="151" fill="#15362b" font-family="Georgia, 'Times New Roman', serif" font-size="24">Horticulture</text>
+  <text x="177" y="181" fill="#15362b" font-family="Georgia, 'Times New Roman', serif" font-size="24">and place</text>
+  <path d="M179 216c31-6 59-4 87 4 25 7 47 7 72-1" stroke="#a7bba7" stroke-width="2"/>
+  <path d="M179 230c29-5 53-2 79 5 28 7 52 6 79-2" stroke="#d9e0d6" stroke-width="2"/>
+  <path d="M267 293c-3-31 1-56 14-83" stroke="#68866f" stroke-width="2"/>
+  <path d="M278 265c-25-1-39-13-41-34 22 1 37 12 41 34Z" fill="#a7bba7"/>
+  <path d="M278 264c-14-15-25-25-41-33" stroke="#35624b" stroke-width="1.5"/>
+  <path d="M283 246c-2-24 9-40 31-49 3 21-8 38-31 49Z" fill="#dce5d8"/>
+  <path d="M283 246c11-18 20-31 31-49" stroke="#35624b" stroke-width="1.5"/>
+  <path d="M330 283h28" stroke="#bd8f55" stroke-linecap="round" stroke-width="3"/>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 430" fill="none" role="img" aria-labelledby="title">
+  <title id="title">Botanical illustration and landscape contours</title>
+  <circle cx="274" cy="199" r="155" fill="#dce5d8" fill-opacity=".09"/>
+  <circle cx="274" cy="199" r="126" stroke="#dce5d8" stroke-opacity=".18"/>
+  <circle cx="274" cy="199" r="96" stroke="#dce5d8" stroke-opacity=".15"/>
+  <path d="M39 332c54-21 94-22 148-5 53 17 97 21 151-2 51-22 96-20 142-5" stroke="#a7bba7" stroke-opacity=".76" stroke-width="2"/>
+  <path d="M28 354c61-19 107-16 158 1 50 17 104 22 157 1 48-19 89-20 135-7" stroke="#a7bba7" stroke-opacity=".55" stroke-width="2"/>
+  <path d="M51 375c58-15 100-12 147 4 54 18 105 19 157 2 49-16 85-17 127-9" stroke="#a7bba7" stroke-opacity=".36" stroke-width="2"/>
+  <path d="M244 300c-7-68 5-136 39-206" stroke="#dce5d8" stroke-linecap="round" stroke-width="4"/>
+  <path d="M266 229c-69-4-110-38-117-102 59 4 105 35 117 102Z" fill="#a7bba7"/>
+  <path d="M265 228c-40-45-72-75-116-101" stroke="#244b3b" stroke-linecap="round" stroke-width="2"/>
+  <path d="M279 180c-5-70 28-118 91-143 8 62-24 112-91 143Z" fill="#dce5d8"/>
+  <path d="M279 179c33-52 60-91 91-142" stroke="#244b3b" stroke-linecap="round" stroke-width="2"/>
+  <path d="M248 273c-59-5-91-33-97-82 51 3 87 28 97 82Z" fill="#68866f"/>
+  <path d="M248 273c-32-37-59-62-97-82" stroke="#183c30" stroke-linecap="round" stroke-width="2"/>
+  <path d="M282 263c12-53 45-82 97-86-8 49-41 78-97 86Z" fill="#bd8f55"/>
+  <path d="M282 263c34-32 62-54 97-86" stroke="#183c30" stroke-linecap="round" stroke-width="2"/>
+  <path d="M164 301h159" stroke="#dce5d8" stroke-linecap="round" stroke-width="3"/>
+  <circle cx="164" cy="301" r="5" fill="#bd8f55"/>
+  <circle cx="323" cy="301" r="5" fill="#bd8f55"/>
+</svg>
