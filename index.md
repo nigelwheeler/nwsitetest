@@ -17,8 +17,10 @@ hero_subtitle: Practical research, spatial and environmental data analysis, and 
 
   <div class="info-card">
     <span class="card-meta">Places, Maps &amp; Area Context</span>
+    <section class="bg-map-subtle">
     <h3>Spatial &amp; Record Mapping</h3>
     <p>Clear GIS maps and organized layers from site notes or study areas, paired with static comparative context such as population, employment, or change over time.</p>
+    </section>
     <a class="card-link-bottom" href="{{ '/services/#spatial-mapping' | relative_url }}">See when this fits &rarr;</a>
   </div>
 

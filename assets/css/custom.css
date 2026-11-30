@@ -1,0 +1,114 @@
+/* assets/css/custom.css */
+:root {
+  --nw-forest-900: #162b20;
+  --nw-forest-700: #234433;
+  --nw-sage-600:   #3f6652;
+  --nw-sage-300:   #b8cbbd;
+  --nw-sage-100:   #eef3ef;
+  --nw-paper-50:   #f8faf8;
+  --nw-ink-900:    #18221c;
+  --nw-ink-600:    #495a50;
+  --nw-border:     rgba(22, 43, 32, 0.14);
+}
+
+/* Toggle button styling works in both ON and OFF states */
+.style-toggle-btn {
+  padding: 0.4rem 0.75rem;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  border: 1px solid #cbd5e1;
+  background: #f1f5f9;
+  color: #0f172a;
+}
+
+html.nw-custom-style-active .style-toggle-btn {
+  background: var(--nw-forest-700);
+  color: var(--nw-paper-50);
+  border-color: var(--nw-forest-900);
+}
+
+/* Global forest-green & sage palette when Custom Styling is ON */
+html.nw-custom-style-active body {
+  color: var(--nw-ink-900);
+  background:
+    radial-gradient(circle at 86% 8%, rgba(63, 102, 82, 0.08), transparent 44%),
+    linear-gradient(180deg, var(--nw-paper-50) 0%, var(--nw-sage-100) 100%);
+}
+
+html.nw-custom-style-active a {
+  color: var(--nw-forest-700);
+  text-decoration-color: rgba(35, 68, 51, 0.36);
+  text-underline-offset: 3px;
+}
+
+html.nw-custom-style-active .site-header,
+html.nw-custom-style-active .site-footer {
+  background: rgba(248, 250, 248, 0.92);
+  border-color: var(--nw-border);
+  color: var(--nw-ink-900);
+}
+
+html.nw-custom-style-active .site-header a,
+html.nw-custom-style-active .site-footer a,
+html.nw-custom-style-active .site-nav a {
+  color: var(--nw-ink-900);
+}
+
+html.nw-custom-style-active .hero-banner,
+html.nw-custom-style-active .page-header-banner {
+  background: rgba(238, 243, 239, 0.85);
+  border: 1px solid var(--nw-border);
+  border-radius: 12px;
+  color: var(--nw-ink-900);
+}
+
+html.nw-custom-style-active .btn-primary {
+  background: var(--nw-forest-700);
+  border-color: var(--nw-forest-900);
+  color: var(--nw-paper-50);
+}
+
+html.nw-custom-style-active .btn-primary:hover {
+  background: var(--nw-forest-900);
+}
+
+/* Opt-in spatial / map grid block */
+html.nw-custom-style-active .bg-map-subtle {
+  background-color: rgba(248, 250, 248, 0.78);
+  background-image:
+    linear-gradient(to right, rgba(35, 68, 51, 0.055) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(35, 68, 51, 0.055) 1px, transparent 1px),
+    radial-gradient(circle at 22% 28%, rgba(63, 102, 82, 0.06), transparent 58%);
+  background-size: 28px 28px, 28px 28px, 100% 100%;
+  border: 1px solid var(--nw-border);
+  border-radius: 12px;
+  padding: 1.5rem;
+}
+
+/* Opt-in duotone landscape image frame */
+html.nw-custom-style-active .duotone-box {
+  position: relative;
+  overflow: hidden;
+  border-radius: 12px;
+  background-color: #172d22;
+}
+
+html.nw-custom-style-active .duotone-box img {
+  display: block;
+  width: 100%;
+  height: auto;
+  filter: grayscale(100%) contrast(1.06) brightness(0.96);
+  opacity: 0.86;
+}
+
+html.nw-custom-style-active .duotone-box::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    linear-gradient(180deg, rgba(23, 45, 34, 0.14) 0%, rgba(23, 45, 34, 0.38) 100%),
+    radial-gradient(circle at 68% 42%, transparent 44%, rgba(248, 250, 248, 0.68) 100%);
+}
