@@ -4,56 +4,27 @@ title: Services
 permalink: /services/
 ---
 
-<p class="eyebrow">Research, mapping &amp; practical insight</p>
+My work sits at the intersection of environmental horticulture, data/database analysis, spatial mapping, and research synthesis. Rather than asking you to guess what that looks like in practice, here is how I help and the kinds of real-world problems I can take on:
 
-<div class="services-intro">
-  <div>
-    <p class="lead">Clear, focused support for people working with land, gardens and environmental data.</p>
-    <p>Every project is shaped around the question you need to answer, with useful outputs and a scale of work that makes sense for you.</p>
-  </div>
-  <figure>
-    <img src="{{ '/assets/images/landscape-research.svg' | relative_url }}" alt="Illustrated patchwork fields, a winding waterway and topographic map lines" />
-  </figure>
-</div>
+## 1. Environmental Horticulture Research & Briefs
+Reviewing guidance, research papers, and practical options around environmental horticulture and summarizing them in plain, usable language.
 
-<section aria-labelledby="service-options">
-  <div class="service-section-heading">
-    <p class="eyebrow">Ways I can help</p>
-    <h2 id="service-options">A useful starting point</h2>
-  </div>
+* **Real-world problems this helps solve:**
+  * A nursery, garden, HTA-style horticultural business, or sustainability team wants a clear comparison of options—such as peat-free growing media approaches, water or resource efficiency, or pollinator/biodiversity planting choices—without wading through dense academic or policy material on its own.
+  * A team preparing a project proposal, sustainability plan, or internal briefing needs an organized summary of current guidance and key trade-offs.
 
-  <div class="service-grid">
-    <article class="service-card">
-      <a href="{{ '/services/spatial-mapping/' | relative_url }}">
-        <img src="{{ '/assets/images/spatial-mapping.svg' | relative_url }}" alt="Illustration of mapped land parcels and a location marker" />
-        <div class="service-card-copy">
-          <h3>Spatial &amp; Record Mapping</h3>
-          <p>Bring site inventories, surveys and historic records together in clear maps and structured data.</p>
-          <span class="card-link">Explore mapping support &rarr;</span>
-        </div>
-      </a>
-    </article>
+## 2. Spatial & Record Mapping
+Turning scattered site records, garden or planting notes, or spatial/survey logs into clear GIS maps and structured layers, paired with comparative area summaries where helpful.
 
-    <article class="service-card">
-      <a href="{{ '/services/research-briefs/' | relative_url }}">
-        <img src="{{ '/assets/images/research-briefs.svg' | relative_url }}" alt="Illustration of a research notebook, leaves and a magnifying glass" />
-        <div class="service-card-copy">
-          <h3>Research &amp; Evidence Briefs</h3>
-          <p>Turn guidance and research into concise, practical summaries for real land-management decisions.</p>
-          <span class="card-link">Explore research support &rarr;</span>
-        </div>
-      </a>
-    </article>
+* **Real-world problems this helps solve:**
+  * A garden, trust, or local project has planting zones, historic garden features, or environmental records spread across notes, plans, and spreadsheets, and needs clear maps to organize work or support funding bids.
+  * A local initiative wants to see how sites, boundaries, corridors, or environmental features relate spatially—and how mapped areas compare on context indicators such as population, employment, or change over time—before committing time or resources.
 
-    <article class="service-card">
-      <a href="{{ '/services/data-analysis/' | relative_url }}">
-        <img src="{{ '/assets/images/data-analysis.svg' | relative_url }}" alt="Illustration of organised data charts over a field pattern" />
-        <div class="service-card-copy">
-          <h3>Data Clean-Up &amp; Analysis</h3>
-          <p>Make environmental, operational and monitoring data easier to check, understand and report.</p>
-          <span class="card-link">Explore data support &rarr;</span>
-        </div>
-      </a>
-    </article>
-  </div>
-</section>
+## 3. Data Clean-Up & Analysis
+Tidying, structuring, and querying spreadsheets, databases, and monitoring records so you can spot patterns and report with confidence.
+
+* **Real-world problems this helps solve:**
+  * Years of survey counts, site logs, or operational records have inconsistent naming, duplicates, or gaps that make summaries unreliable.
+  * A group, trust, or public/environmental team has raw data sitting in tables or databases and needs clean queries, structured summaries, and clear tables or charts to answer specific questions.
+
+[Get in touch to talk through a problem or project]({{ "/contact/" | relative_url }})
