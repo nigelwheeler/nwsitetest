@@ -1,21 +1,23 @@
 ---
 layout: page
-title: "Regional & Local Sustainability Context"
-eyebrow: "GIS, ONS Data & Sustainability Context"
-subtitle: "Turn a location, postcode, or local authority into a clear regional context package linking spatial data, socio-economic indicators, and local vulnerability."
+title: "Sustainability Guidance for Business Decisions"
+eyebrow: "Regional & Local Context"
+subtitle: "Place sustainability priorities in context with relevant research, spatial information and local indicators."
 permalink: /services/regional-sustainability-context/
 ---
 
 ## Overview
 
-Sustainability reporting can easily feel disconnected from the real places and people around an organization—especially when staff are filling in routine figures without seeing how their work links to local conditions. Drawing on QGIS workflows, official ONS data, and structured research, this service puts a location or organization's sustainability activity into a clear regional and local context.
+Sustainability choices can be hard to relate to the real places and people around a business, especially when decisions are framed through broad targets or routine reporting figures. Sustainability guidance can help make that context visible.
 
-Starting from a postcode, local authority, or target area, the workflow resolves encompassing UK statistical geographies (`ITL1`, `ITL2`, and `LAD` codes) and brings together relevant socio-economic and demographic indicators alongside finer-grained `LSOA` and `MSOA` vulnerability data. It is built around environmental horticulture and land-based projects, while also working well for multi-site teams and office-based organizations looking to make sustainability context more meaningful and engaging.
+This service connects a business or organisational question with regional and local data, structured research, and spatial context. Starting from a postcode, local authority, or target area, it brings together relevant socio-economic and demographic patterns and shows how they relate to sustainability priorities. The aim is to help teams frame decisions, compare locations, plan engagement, or explain their approach in reporting—without treating any single indicator as the whole answer.
+
+The approach is grounded in environmental horticulture and land-based work, and can also support multi-site teams or office-based organisations seeking a clearer regional-to-local sustainability context.
 
 ## Who This Is For
 
 * **Horticultural, land, and community projects:** Teams wanting regional and local socio-economic and environmental context before launching or reporting on place-based work.
-* **Organizations and sustainability leads:** Teams looking to move beyond routine form-filling so staff and stakeholders see how local people, places, and sustainability goals connect.
+* **Businesses and sustainability leads:** Teams making sustainability decisions who need to understand local context, compare locations, or explain priorities to staff and stakeholders.
 * **Planners, charities, and researchers:** Groups needing consistent regional-to-local baselines across UK geographies without rebuilding lookups from scratch each time.
 
 ## What You Get (Deliverables)

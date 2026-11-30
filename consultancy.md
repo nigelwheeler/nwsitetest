@@ -2,14 +2,14 @@
 layout: page
 title: Research & Consultancy
 eyebrow: Independent, evidence-led support
-subtitle: Research synthesis, spatial analysis and data work for environmental horticulture and place-based questions.
+subtitle: Research, mapping, data and sustainability context to support better-informed business and place-based decisions.
 permalink: /consultancy/
 description: Independent research, GIS mapping and data analysis by Nigel Wheeler.
 ---
 
-This work brings together horticultural understanding and analytical skills to make evidence, places and records easier to work with. Each project is scoped around a clear question, with methods and limitations explained in plain language.
+This work brings together horticultural understanding and analytical skills to make evidence, places and records easier to work with. I also help businesses and organisations understand the sustainability context around a decision, bringing relevant evidence, local conditions and available data into view. Each project is scoped around a clear question, with methods and limitations explained in plain language.
 
-<div class="card-grid">
+<div class="card-grid consultancy-offers">
   <a class="info-card" href="{{ '/services/research-briefs/' | relative_url }}">
     <span class="card-meta">Evidence &amp; options</span>
     <h3>Research briefs</h3>
@@ -29,6 +29,13 @@ This work brings together horticultural understanding and analytical skills to m
     <h3>Data clean-up &amp; analysis</h3>
     <p>Structured records, proportionate checks and clear summaries that make data easier to use.</p>
     <span class="pathway-link">Explore data analysis <span aria-hidden="true">&rarr;</span></span>
+  </a>
+
+  <a class="info-card" href="{{ '/services/regional-sustainability-context/' | relative_url }}">
+    <span class="card-meta">Context for business decisions</span>
+    <h3>Sustainability guidance</h3>
+    <p>Bring relevant evidence, local indicators and place-based context together to understand how sustainability priorities relate to a business decision.</p>
+    <span class="pathway-link">Explore sustainability guidance <span aria-hidden="true">&rarr;</span></span>
   </a>
 </div>
 
