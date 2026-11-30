@@ -6,7 +6,7 @@
   function readState() {
     try {
       const val = window.localStorage.getItem(STORAGE_KEY);
-      return val === null ? true : val === "true";
+      return val === "true"; //null ? true : val === "true";
     } catch (e) {
       return true;
     }

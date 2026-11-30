@@ -11,7 +11,7 @@
     (function () {
       try {
         var saved = window.localStorage.getItem("nw_custom_styling_enabled");
-        var enabled = saved === null ? true : saved === "true";
+        var enabled = saved === "true"; //null ? true : saved === "true";
         document.documentElement.classList.toggle("nw-custom-style-active", enabled);
         document.documentElement.dataset.nwCustomStyle = enabled ? "on" : "off";
       } catch (e) {
