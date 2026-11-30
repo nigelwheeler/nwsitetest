@@ -14,18 +14,22 @@
 
   <header class="site-header">
     <div class="wrap header-inner">
-      <a class="brand-link" href="{{ '/' | relative_url }}" aria-label="Nigel Wheeler home">
-        <img src="{{ '/assets/images/logo-nigel-wheeler.svg' | relative_url }}" alt="" class="brand-logo" width="420" height="84">
-      </a>
+      {% if page.url contains '/consultancy' or page.url contains '/services/' or page.url contains '/projects/' %}
+        <a class="brand-link" href="{{ '/' | relative_url }}" aria-label="Wheeler Environmental home">
+          <img src="{{ '/assets/images/wheelerenv_branding_pack/wheelerenv_primary.svg' | relative_url }}" alt="" class="brand-logo brand-logo-environmental" width="330" height="90">
+        </a>
+      {% else %}
+        <a class="brand-link" href="{{ '/' | relative_url }}" aria-label="Nigel Wheeler home">
+          <img src="{{ '/assets/images/logo-nigel-wheeler.svg' | relative_url }}" alt="" class="brand-logo" width="420" height="84">
+        </a>
+      {% endif %}
+      <nav class="site-nav desktop-nav" aria-label="Main navigation">
+        {% include site-nav-links.html %}
+      </nav>
       <details class="nav-disclosure">
         <summary class="menu-toggle"><span class="menu-icon" aria-hidden="true"></span><span>Menu</span></summary>
-        <nav class="site-nav" aria-label="Main navigation">
-          <a href="{{ '/' | relative_url }}"{% if page.url == '/' %} class="active" aria-current="page"{% endif %}>Home</a>
-          <a href="{{ '/consultancy/' | relative_url }}"{% if page.url contains '/consultancy' or page.url contains '/services' or page.url contains '/projects' %} class="active" aria-current="page"{% endif %}>Research &amp; consultancy</a>
-          <a href="{{ '/gardening/' | relative_url }}"{% if page.url contains '/gardening' %} class="active" aria-current="page"{% endif %}>Gardening</a>
-          <a href="{{ '/publications/' | relative_url }}"{% if page.url contains '/publications' %} class="active" aria-current="page"{% endif %}>Publications</a>
-          <a href="{{ '/about/' | relative_url }}"{% if page.url == '/about/' %} class="active" aria-current="page"{% endif %}>About</a>
-          <a href="{{ '/contact/' | relative_url }}"{% if page.url == '/contact/' %} class="active" aria-current="page"{% endif %}>Contact</a>
+        <nav class="site-nav mobile-nav" aria-label="Main navigation">
+          {% include site-nav-links.html %}
         </nav>
       </details>
     </div>
@@ -57,7 +61,7 @@
         <a href="{{ '/consultancy/' | relative_url }}">Consultancy</a>
         <a href="{{ '/gardening/' | relative_url }}">Gardening</a>
         <a href="{{ '/publications/' | relative_url }}">Publications</a>
-        <a href="{{ '/about/' | relative_url }}">About</a>
+        <a href="{{ '/about/' | relative_url }}">My Story</a>
         <a href="{{ '/contact/' | relative_url }}">Contact</a>
       </div>
       <small class="footer-note">&copy; {{ site.time | date: "%Y" }} Nigel Wheeler</small>

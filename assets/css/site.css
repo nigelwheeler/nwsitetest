@@ -140,8 +140,23 @@ p {
   height: auto;
 }
 
+.brand-logo-environmental {
+  height: 90px;
+  object-fit: cover;
+  object-position: center 38%;
+}
+
 .nav-disclosure {
+  display: none;
   position: relative;
+}
+
+.desktop-nav {
+  display: flex;
+}
+
+.mobile-nav {
+  display: none;
 }
 
 .menu-toggle {
@@ -831,6 +846,10 @@ pre {
     width: min(300px, 38vw);
   }
 
+  .brand-logo-environmental {
+    height: 82px;
+  }
+
   .site-nav a {
     padding-inline: 0.5rem;
     font-size: 0.82rem;
@@ -853,6 +872,18 @@ pre {
 
   .brand-logo {
     width: min(275px, 65vw);
+  }
+
+  .brand-logo-environmental {
+    height: 72px;
+  }
+
+  .desktop-nav {
+    display: none;
+  }
+
+  .nav-disclosure {
+    display: block;
   }
 
   .menu-toggle {
@@ -903,7 +934,7 @@ pre {
     top: 6px;
   }
 
-  .site-nav {
+  .mobile-nav {
     position: absolute;
     top: calc(100% + 0.7rem);
     right: 0;
@@ -918,7 +949,7 @@ pre {
     box-shadow: var(--shadow);
   }
 
-  .nav-disclosure[open] .site-nav {
+  .nav-disclosure[open] .mobile-nav {
     display: flex;
   }
 

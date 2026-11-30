@@ -83,12 +83,12 @@ description: Professional gardening, environmental horticulture research, and sp
 <section class="home-about">
   <div class="wrap home-about-inner">
     <div>
-      <span class="section-kicker">A little about me</span>
-      <h2>Rooted in practical horticulture. Curious about the bigger picture.</h2>
+      <span class="section-kicker">The person behind the practice</span>
+      <h2>A winding path, with a practical thread.</h2>
     </div>
     <div>
-      <p>I am a second-year student on the Level 6 RHS Master of Horticulture programme, with hands-on gardening experience and an earlier background in database work. That mix informs how I approach environmental horticulture, research and spatial analysis.</p>
-      <a class="text-link" href="{{ '/about/' | relative_url }}">More about Nigel <span aria-hidden="true">&rarr;</span></a>
+      <p>From business data and marine engineering to horticulture, the work has always come back to understanding how things function and making complex questions more manageable. I bring that perspective to practical horticulture, research and spatial analysis.</p>
+      <a class="text-link" href="{{ '/about/' | relative_url }}">Read my story <span aria-hidden="true">&rarr;</span></a>
     </div>
   </div>
 </section>
