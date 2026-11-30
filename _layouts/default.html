@@ -11,7 +11,7 @@
   <header class="site-header">
     <div class="wrap header-inner">
       <a class="brand-link" href="{{ '/' | relative_url }}">
-        <img src="{{ '/assets/images/logo-wheeler-env-hort.svg' | relative_url }}" alt="{{ site.title }}" class="brand-logo">
+        <img src="{{ '/assets/images/logo-wheeler-env-hort.png' | relative_url }}" alt="{{ site.title }}" class="brand-logo">
       </a>
       <nav class="site-nav" aria-label="Main navigation">
         <a href="{{ '/' | relative_url }}"{% if page.url == '/' %} class="active"{% endif %}>Home</a>
@@ -30,7 +30,7 @@
       <h1>{{ page.hero_title | default: site.title }}</h1>
       <p class="hero-subtitle">{{ page.hero_subtitle | default: site.description }}</p>
       <div class="btn-row">
-        <a class="btn btn-primary" href="{{ '/services/' | relative_url }}">See If a Service Fits</a>
+        <a class="btn btn-primary" href="{{ '/services/' | relative_url }}">Match Your Situation to a Service</a>
         <a class="btn btn-secondary" href="{{ '/projects/' | relative_url }}">Explore Projects &amp; Maps</a>
       </div>
     </div>
@@ -40,10 +40,12 @@
   <main class="page-content">
     <div class="wrap">
       {% unless page.layout == 'home' %}
-      <div class="page-header-strip">
-        <h1>{{ page.title }}</h1>
-        {% if page.subtitle %}<p class="page-lead">{{ page.subtitle }}</p>{% endif %}
-      </div>
+        {% include breadcrumbs.html %}
+        <div class="page-header-banner">
+          {% if page.eyebrow %}<span class="page-header-eyebrow">{{ page.eyebrow }}</span>{% endif %}
+          <h1>{{ page.title }}</h1>
+          {% if page.subtitle %}<p class="page-lead">{{ page.subtitle }}</p>{% endif %}
+        </div>
       {% endunless %}
 
       {{ content }}

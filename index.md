@@ -1,15 +1,39 @@
 ---
 layout: home
 title: Home
+hero_title: Wheeler Environmental Horticulture Research & Analysis
+hero_subtitle: Practical research, spatial and environmental data analysis, and comparative evidence synthesis for environmental horticulture—distinct from commercial food agronomy.
 ---
 
-# Wheeler Environmental Horticulture Research & Analysis
-**Environmental Horticulture Research & Analysis**
+## Which Situation Sounds Closest to Yours?
 
-I support growers, nurseries, garden centres, gardens, sustainability teams, and environmental or community initiatives with practical research, database and data analysis, and spatial mapping focused on environmental horticulture—distinct from commercial food agronomy.
+<div class="card-grid">
+  <div class="info-card">
+    <span class="card-meta">Weighing Options &amp; Guidance</span>
+    <h3>Environmental Horticulture Research Briefs</h3>
+    <p>Plain-English comparisons of sustainability options, sector guidance, and evidence—for nurseries, gardens, HTA-style businesses, and sustainability teams.</p>
+    <a class="card-link-bottom" href="{{ '/services/#research-briefs' | relative_url }}">See when this fits &rarr;</a>
+  </div>
 
-Starting from my Level 6 RHS Master of Horticulture (MHort) studies and hands-on gardening experience, and backed by database querying and GIS skills, I turn messy records and complex guidance into clear, evidence-led work.
+  <div class="info-card">
+    <span class="card-meta">Places, Maps &amp; Area Context</span>
+    <h3>Spatial &amp; Record Mapping</h3>
+    <p>Clear GIS maps and organized layers from site notes or study areas, paired with static comparative context such as population, employment, or change over time.</p>
+    <a class="card-link-bottom" href="{{ '/services/#spatial-mapping' | relative_url }}">See when this fits &rarr;</a>
+  </div>
 
-* [See Problems I Help Solve & Services]({{ "/services/" | relative_url }})
-* [View Projects & Maps]({{ "/projects/" | relative_url }})
-* [About Nigel Wheeler]({{ "/about/" | relative_url }})
+  <div class="info-card">
+    <span class="card-meta">Spreadsheets, Logs &amp; Queries</span>
+    <h3>Data Clean-Up &amp; Analysis</h3>
+    <p>Tidying messy records, logs, or databases and running structured queries so you can spot patterns and report with confidence.</p>
+    <a class="card-link-bottom" href="{{ '/services/#data-analysis' | relative_url }}">See when this fits &rarr;</a>
+  </div>
+</div>
+
+## Grounded in Horticulture &amp; Data
+
+I am a second-year student on the Level 6 RHS Master of Horticulture (MHort) programme, combining hands-on gardening experience with database querying and GIS skills. My focus is on **environmental horticulture**—the ornamental, landscaping, green-space, and sustainability space reflected in work by the Horticultural Trades Association (HTA), the RHS Environmental Horticulture Group, and sector research such as the 2024 Oxford Economics report.
+
+* [Compare situations and see what fits]({{ "/services/" | relative_url }})
+* [View ongoing project notes and comparative map structure]({{ "/projects/" | relative_url }})
+* [Read about my background and focus]({{ "/about/" | relative_url }})

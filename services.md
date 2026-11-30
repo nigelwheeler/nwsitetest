@@ -1,30 +1,65 @@
 ---
 layout: page
-title: Services
+title: Services — Find the Right Fit for Your Situation
+eyebrow: Practical Deliverables
+subtitle: Start with the problem or decision in front of you to see which type of support makes sense.
 permalink: /services/
 ---
 
-My work sits at the intersection of environmental horticulture, data/database analysis, spatial mapping, and research synthesis. Rather than asking you to guess what that looks like in practice, here is how I help and the kinds of real-world problems I can take on:
+<div class="fit-strip" aria-label="Jump by situation">
+  <a class="fit-pill" href="#research-briefs">
+    <strong>1. Choosing an Approach</strong>
+    <span>Compare guidance, options &amp; trade-offs</span>
+  </a>
+  <a class="fit-pill" href="#spatial-mapping">
+    <strong>2. Mapping &amp; Area Context</strong>
+    <span>Turn site notes &amp; zones into maps + tables</span>
+  </a>
+  <a class="fit-pill" href="#data-analysis">
+    <strong>3. Messy Data &amp; Reporting</strong>
+    <span>Clean logs, query tables &amp; check trends</span>
+  </a>
+</div>
 
-## 1. Environmental Horticulture Research & Briefs
-Reviewing guidance, research papers, and practical options around environmental horticulture and summarizing them in plain, usable language.
+## 1. Environmental Horticulture Research & Briefs {#research-briefs}
 
-* **Real-world problems this helps solve:**
-  * A nursery, garden, HTA-style horticultural business, or sustainability team wants a clear comparison of options—such as peat-free growing media approaches, water or resource efficiency, or pollinator/biodiversity planting choices—without wading through dense academic or policy material on its own.
-  * A team preparing a project proposal, sustainability plan, or internal briefing needs an organized summary of current guidance and key trade-offs.
+**Deliverable:** A structured, plain-English briefing that reviews guidance, research papers, or practical options around a specific environmental horticulture question and sets out key trade-offs.
 
-## 2. Spatial & Record Mapping
-Turning scattered site records, garden or planting notes, or spatial/survey logs into clear GIS maps and structured layers, paired with comparative area summaries where helpful.
+<div class="decision-box">
+  <strong class="decision-label">A good match if you are weighing options—such as:</strong>
+  <ul>
+    <li>A nursery, garden, HTA-style business, or sustainability team comparing practical approaches—like peat-free growing media, water or resource efficiency, or biodiversity/pollinator planting—without wading through dense reports alone.</li>
+    <li>Preparing a project proposal, sustainability plan, or internal briefing and wanting organized evidence rather than generic claims.</li>
+  </ul>
+  <strong>Not the right match if:</strong> You need formal statutory/legal sign-off or commercial crop agronomy/soil-testing advice.
+</div>
 
-* **Real-world problems this helps solve:**
-  * A garden, trust, or local project has planting zones, historic garden features, or environmental records spread across notes, plans, and spreadsheets, and needs clear maps to organize work or support funding bids.
-  * A local initiative wants to see how sites, boundaries, corridors, or environmental features relate spatially—and how mapped areas compare on context indicators such as population, employment, or change over time—before committing time or resources.
+## 2. Spatial & Record Mapping {#spatial-mapping}
 
-## 3. Data Clean-Up & Analysis
-Tidying, structuring, and querying spreadsheets, databases, and monitoring records so you can spot patterns and report with confidence.
+**Deliverable:** Clean GIS maps and organized spatial layers built from your site notes, records, or study areas—optionally paired with static comparative report sections covering context such as population, employment, or change over time.
 
-* **Real-world problems this helps solve:**
-  * Years of survey counts, site logs, or operational records have inconsistent naming, duplicates, or gaps that make summaries unreliable.
-  * A group, trust, or public/environmental team has raw data sitting in tables or databases and needs clean queries, structured summaries, and clear tables or charts to answer specific questions.
+<div class="decision-box">
+  <strong class="decision-label">A good match if you are working with places—such as:</strong>
+  <ul>
+    <li>A garden, trust, or local project with planting zones, features, or records spread across notes, plans, and spreadsheets that needs clear maps to organize work or support funding bids.</li>
+    <li>A local initiative or corridor study comparing areas spatially—looking at site context alongside indicators like population, employment, or change over time—before committing time or resources.</li>
+  </ul>
+  <strong>Not the right match if:</strong> You require a licensed land/boundary survey or live interactive web-GIS hosting.
+</div>
 
-[Get in touch to talk through a problem or project]({{ "/contact/" | relative_url }})
+## 3. Data Clean-Up & Analysis {#data-analysis}
+
+**Deliverable:** Tidied, structured tables or databases, repeatable queries/checks, and clear summaries or tables that answer specific questions from your data.
+
+<div class="decision-box">
+  <strong class="decision-label">A good match if your records need order—such as:</strong>
+  <ul>
+    <li>Years of survey counts, site logs, or operational spreadsheets with inconsistent naming, duplicates, or gaps that make summaries unreliable.</li>
+    <li>Raw records sitting in spreadsheets or databases where you need clean queries, structured summaries, and clear tables to answer specific questions or support reporting.</li>
+  </ul>
+  <strong>Not the right match if:</strong> You need full-time in-house data engineering or live enterprise software deployment.
+</div>
+
+<div class="btn-row">
+  <a class="btn btn-accent" href="{{ '/contact/' | relative_url }}">Talk Through Your Situation</a>
+</div>

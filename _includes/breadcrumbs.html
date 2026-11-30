@@ -1,0 +1,14 @@
+<nav class="breadcrumbs" aria-label="Breadcrumb">
+  <a href="{{ '/' | relative_url }}">Home</a>
+  {% if page.url != '/' %}
+    {% if page.collection == 'projects' %}
+      <span class="crumb-sep" aria-hidden="true">/</span>
+      <a href="{{ '/projects/' | relative_url }}">Projects &amp; Maps</a>
+      <span class="crumb-sep" aria-hidden="true">/</span>
+      <span class="crumb-current">{{ page.title }}</span>
+    {% else %}
+      <span class="crumb-sep" aria-hidden="true">/</span>
+      <span class="crumb-current">{{ page.title }}</span>
+    {% endif %}
+  {% endif %}
+</nav>
