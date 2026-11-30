@@ -127,6 +127,11 @@ p {
   gap: 2rem;
 }
 
+.header-inner-environmental {
+  min-height: 98px;
+  padding-bottom: 8px;
+}
+
 .brand-link {
   display: inline-flex;
   flex: 0 1 auto;
@@ -868,6 +873,10 @@ pre {
 
   .header-inner {
     min-height: 76px;
+  }
+
+  .header-inner-environmental {
+    min-height: 84px;
   }
 
   .brand-logo {

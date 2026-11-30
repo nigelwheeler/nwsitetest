@@ -12,9 +12,14 @@
 <body>
   <a class="skip-link" href="#main-content">Skip to content</a>
 
+  {% assign uses_environmental_brand = false %}
+  {% if page.url contains '/consultancy' or page.url contains '/services/' or page.url contains '/projects/' %}
+    {% assign uses_environmental_brand = true %}
+  {% endif %}
+
   <header class="site-header">
-    <div class="wrap header-inner">
-      {% if page.url contains '/consultancy' or page.url contains '/services/' or page.url contains '/projects/' %}
+    <div class="wrap header-inner{% if uses_environmental_brand %} header-inner-environmental{% endif %}">
+      {% if uses_environmental_brand %}
         <a class="brand-link" href="{{ '/' | relative_url }}" aria-label="Wheeler Environmental home">
           <img src="{{ '/assets/images/wheelerenv_branding_pack/wheelerenv_primary.svg' | relative_url }}" alt="" class="brand-logo brand-logo-environmental" width="330" height="90">
         </a>
