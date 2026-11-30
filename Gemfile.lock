@@ -41,6 +41,8 @@ GEM
       listen (~> 3.0)
     kramdown (2.3.2)
       rexml
+    kramdown-parser-gfm (1.1.0)
+      kramdown (~> 2.0)
     liquid (4.0.4)
     listen (3.10.1)
       logger
@@ -75,6 +77,7 @@ DEPENDENCIES
   jekyll (~> 3.9)
   jekyll-feed (~> 0.17)
   jekyll-seo-tag (~> 2.8)
+  kramdown-parser-gfm (~> 1.1)
   liquid (>= 4.0.4, < 5.0)
   wdm (>= 0.1.0)
 
