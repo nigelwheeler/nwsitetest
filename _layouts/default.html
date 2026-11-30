@@ -5,22 +5,17 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>{% if page.title %}{{ page.title }} | {% endif %}{{ site.title }}</title>
   <meta name="description" content="{{ page.description | default: site.description }}">
-
-  <!-- Early state sync before paint so there is no flash of unstyled/wrong mode -->
   <script>
     (function () {
       try {
         var saved = window.localStorage.getItem("nw_custom_styling_enabled");
-        var enabled = saved === "true"; //null ? true : saved === "true";
+        var enabled = saved === "true";
         document.documentElement.classList.toggle("nw-custom-style-active", enabled);
-        document.documentElement.dataset.nwCustomStyle = enabled ? "on" : "off";
       } catch (e) {
-        document.documentElement.classList.add("nw-custom-style-active");
+        document.documentElement.classList.remove("nw-custom-style-active");
       }
     })();
   </script>
-
-  <!-- Base stylesheet first, then custom forest-green/sage layer -->
   <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
   <link rel="stylesheet" href="{{ '/assets/css/custom.css' | relative_url }}">
 </head>
@@ -28,7 +23,13 @@
   <header class="site-header">
     <div class="wrap header-inner">
       <a class="brand-link" href="{{ '/' | relative_url }}">
-        <img src="{{ '/assets/images/logo-wheeler-env-hort.png' | relative_url }}" alt="{{ site.title }}" class="brand-logo">
+        <img
+          src="{{ '/assets/images/wheelerenv_logo_sage.webp' | relative_url }}"
+          data-logo-default="{{ '/assets/images/wheelerenv_logo_sage.webp' | relative_url }}"
+          data-logo-custom="{{ '/assets/images/wheelerenv_logo_green.webp' | relative_url }}"
+          alt="{{ site.title }}"
+          class="brand-logo"
+        >
       </a>
       <nav class="site-nav" aria-label="Main navigation">
         <a href="{{ '/' | relative_url }}"{% if page.url == '/' %} class="active"{% endif %}>Home</a>
@@ -39,13 +40,11 @@
       </nav>
       <button
         type="button"
-        role="switch"
-        aria-checked="true"
-        data-style-toggle
+        id="nw-style-toggle"
         class="style-toggle-btn"
-      >
-        Custom Styling: ON
-      </button>
+        role="switch"
+        aria-checked="false"
+      >Custom Styling: OFF</button>
     </div>
   </header>
 

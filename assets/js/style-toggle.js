@@ -1,42 +1,76 @@
-/* assets/js/style-toggle.js */
 (function () {
-  const STORAGE_KEY = "nw_custom_styling_enabled";
-  const ACTIVE_CLASS = "nw-custom-style-active";
+  var STORAGE_KEY = "nw_custom_styling_enabled";
+  var ACTIVE_CLASS = "nw-custom-style-active";
 
-  function readState() {
+  function readSavedPreference() {
     try {
-      const val = window.localStorage.getItem(STORAGE_KEY);
-      return val === "true"; //null ? true : val === "true";
+      return window.localStorage.getItem(STORAGE_KEY) === "true";
     } catch (e) {
-      return true;
+      return false;
     }
   }
 
-  function writeState(enabled) {
+  function writeSavedPreference(isOn) {
     try {
-      window.localStorage.setItem(STORAGE_KEY, String(enabled));
+      window.localStorage.setItem(STORAGE_KEY, isOn ? "true" : "false");
     } catch (e) {
-      // Ignore storage quota / privacy mode errors
+      // Ignore storage errors
     }
   }
 
-  function applyState(enabled) {
-    document.documentElement.classList.toggle(ACTIVE_CLASS, enabled);
-    document.documentElement.dataset.nwCustomStyle = enabled ? "on" : "off";
-    document.querySelectorAll("[data-style-toggle]").forEach(function (btn) {
-      btn.setAttribute("aria-checked", String(enabled));
-      btn.textContent = enabled ? "Custom Styling: ON" : "Custom Styling: OFF";
-    });
+  function getToggleButton() {
+    return document.getElementById("nw-style-toggle") || document.querySelector(".style-toggle-btn");
   }
 
-  let currentState = readState();
-  applyState(currentState);
+  function isStyleActive() {
+    return document.documentElement.classList.contains(ACTIVE_CLASS);
+  }
 
-  document.addEventListener("click", function (event) {
-    const btn = event.target.closest("[data-style-toggle]");
+  function renderUI() {
+    var active = isStyleActive();
+
+    var btn = getToggleButton();
+    if (btn) {
+      btn.setAttribute("aria-checked", active ? "true" : "false");
+      btn.textContent = active ? "Custom Styling: ON" : "Custom Styling: OFF";
+    }
+
+    var logo = document.querySelector(".brand-logo");
+    if (logo) {
+      var nextLogo = active
+        ? logo.getAttribute("data-logo-custom")
+        : logo.getAttribute("data-logo-default");
+      if (nextLogo && logo.getAttribute("src") !== nextLogo) {
+        logo.setAttribute("src", nextLogo);
+      }
+    }
+  }
+
+  function setStyleActive(isOn) {
+    document.documentElement.classList.toggle(ACTIVE_CLASS, Boolean(isOn));
+    writeSavedPreference(Boolean(isOn));
+    renderUI();
+  }
+
+  function onDocumentClick(event) {
+    var btn = getToggleButton();
     if (!btn) return;
-    currentState = !currentState;
-    writeState(currentState);
-    applyState(currentState);
-  });
+    if (event.target === btn || btn.contains(event.target)) {
+      event.preventDefault();
+      var nextState = !isStyleActive();
+      setStyleActive(nextState);
+    }
+  }
+
+  function start() {
+    document.documentElement.classList.toggle(ACTIVE_CLASS, readSavedPreference());
+    renderUI();
+    document.addEventListener("click", onDocumentClick);
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", start);
+  } else {
+    start();
+  }
 })();
