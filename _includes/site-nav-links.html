@@ -1,6 +1,5 @@
 <a href="{{ '/' | relative_url }}"{% if page.url == '/' %} class="active" aria-current="page"{% endif %}>Home</a>
-<a href="{{ '/consultancy/' | relative_url }}"{% if page.url contains '/consultancy' or page.url contains '/services' or page.url contains '/projects' %} class="active" aria-current="page"{% endif %}>Research &amp; consultancy</a>
-<a href="{{ '/gardening/' | relative_url }}"{% if page.url contains '/gardening' %} class="active" aria-current="page"{% endif %}>Gardening</a>
+<a href="{{ '/consultancy/' | relative_url }}"{% if page.url contains '/consultancy' or page.url contains '/services' or page.url contains '/projects' %} class="active" aria-current="page"{% endif %}>Consultancy</a>
 <a href="{{ '/publications/' | relative_url }}"{% if page.url contains '/publications' %} class="active" aria-current="page"{% endif %}>Publications</a>
 <a href="{{ '/about/' | relative_url }}"{% if page.url == '/about/' %} class="active" aria-current="page"{% endif %}>My Story</a>
 <a href="{{ '/contact/' | relative_url }}"{% if page.url == '/contact/' %} class="active" aria-current="page"{% endif %}>Contact</a>

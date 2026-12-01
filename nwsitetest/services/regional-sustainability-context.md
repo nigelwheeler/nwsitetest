@@ -1,37 +1,43 @@
 ---
 layout: page
 title: "Sustainability Guidance for Business Decisions"
-eyebrow: "Regional & Local Context"
-subtitle: "Place sustainability priorities in context with relevant research, spatial information and local indicators."
+eyebrow: "Research, data & local context"
+subtitle: "Evidence-led support to help businesses understand sustainability priorities and decide what to do next."
 permalink: /services/regional-sustainability-context/
 ---
 
 ## Overview
 
-Sustainability choices can be hard to relate to the real places and people around a business, especially when decisions are framed through broad targets or routine reporting figures. Sustainability guidance can help make that context visible.
+Sustainability decisions can be difficult to connect to the places and people around a business, especially when reporting figures or broad targets do not explain what matters locally. This service brings relevant research, regional and local data, and place-based context together to help make those decisions clearer.
 
-This service connects a business or organisational question with regional and local data, structured research, and spatial context. Starting from a postcode, local authority, or target area, it brings together relevant socio-economic and demographic patterns and shows how they relate to sustainability priorities. The aim is to help teams frame decisions, compare locations, plan engagement, or explain their approach in reporting—without treating any single indicator as the whole answer.
-
-The approach is grounded in environmental horticulture and land-based work, and can also support multi-site teams or office-based organisations seeking a clearer regional-to-local sustainability context.
+Starting from a business question and, where useful, a postcode, local authority or target area, the work can relate sustainability priorities to available socio-economic and demographic information. It is grounded in environmental horticulture and land-based work, and can also support multi-site teams or organisations that need a consistent regional-to-local view.
 
 ## Who This Is For
 
-* **Horticultural, land, and community projects:** Teams wanting regional and local socio-economic and environmental context before launching or reporting on place-based work.
-* **Businesses and sustainability leads:** Teams making sustainability decisions who need to understand local context, compare locations, or explain priorities to staff and stakeholders.
-* **Planners, charities, and researchers:** Groups needing consistent regional-to-local baselines across UK geographies without rebuilding lookups from scratch each time.
+* **Horticultural and land-based businesses:** Teams weighing sustainability priorities and wanting evidence that relates to their operations and local context.
+* **Sustainability leads and business owners:** People who need to compare options, explain priorities to colleagues or stakeholders, or make reporting more meaningful.
+* **Community projects, charities and researchers:** Groups that need a clear picture of local context to inform a project, proposal or place-based decision.
 
-## What You Get (Deliverables)
+## What You Get
 
-* **Styled QGIS map layers & map tips:** Spatial outputs structured around official statistical hierarchies (`ITL1` / `ITL2` / `LAD`, with `LSOA` and `MSOA` vulnerability layers) ready for inspection and presentation.
-* **Regional & local context summary report:** A clear, readable briefing connecting socio-economic and demographic indicators to your area and sustainability pillars.
-* **Source & methodology notes:** Transparent documentation of geographies, ONS data coverage, and analytical caveats so findings can be shared with confidence.
+* **Sustainability decision brief:** A concise, plain-English brief focused on the question at hand, with evidence, options, limitations and practical next steps.
+* **Options and trade-offs:** A balanced comparison of relevant approaches, making the implications and uncertainties clear.
+* **Regional and local context:** Where relevant, maps or summary tables connecting a location with available local and regional data and appropriate socio-economic or demographic indicators.
+* **Source and method notes:** Clear references, data coverage and analytical caveats so readers can understand how the findings were reached.
+* **Discussion and handover:** A conversation to explain the brief, discuss questions and identify any further investigation that may be needed.
 
 ## How We Work Together
 
-1. **Scope & Inputs:** We agree your target locations (postcodes, local authorities, or areas), key questions, and which sustainability or reporting themes matter most.
-2. **Spatial & Data Processing:** Using repeatable QGIS tooling and official ONS datasets, I resolve the relevant regional and local hierarchies, attach socio-economic and vulnerability indicators, and prepare map layers and summaries.
-3. **Handover & Next Steps:** You receive the map layers, summary report, and source notes, with clear guidance on how to use them in planning, engagement, or reporting.
+1. **Define the question:** We agree the decision, audience, useful inputs and what is in or out of scope.
+2. **Review and compare:** I bring relevant research and available data together, making evidence gaps and uncertainty visible.
+3. **Present the findings:** You receive a concise brief and any agreed maps or tables, with clear sources and practical next steps.
 
-## Related Work & Next Steps
+## Scope and Limitations
 
-Explore examples of my spatial and research work in the [Projects]({{ "/projects/" | relative_url }}) section or [get in touch]({{ "/about/" | relative_url }}) to discuss a location, dataset, or reporting need.
+The work provides research and decision support; it is not an ecological survey, engineering design, certification, legal or compliance opinion, or specialist production prescription. Regional indicators describe wider areas rather than individual sites, and do not by themselves prove the impact of a particular action.
+
+<section class="service-cta">
+  <h2>Put the decision in context.</h2>
+  <p>Share the question, place or information you are working with to explore what kind of evidence would be useful.</p>
+  <a class="button-link" href="{{ '/contact/' | relative_url }}">Discuss sustainability guidance</a>
+</section>

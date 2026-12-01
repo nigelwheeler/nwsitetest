@@ -1,25 +1,14 @@
 ---
 layout: page
-title: Professional Gardening
-eyebrow: Hands-on horticultural work
-subtitle: Practical gardening, presented as a distinct part of an independent horticultural practice.
+title: Practical Horticulture
+eyebrow: Experience behind the work
+subtitle: Hands-on gardening experience informs Wheeler Environmental's research and decision support.
 permalink: /gardening/
-description: Professional gardening by Nigel Wheeler. Service details are being prepared.
+description: Practical horticultural experience that informs Wheeler Environmental's independent research and decision support.
 ---
 
-This section will describe Nigel's professional gardening work separately from research and consultancy. It is intended to give prospective clients a clear picture of the work, approach and practical arrangements.
+Gardening and horticulture are part of the practical foundation of my work. Experience with plants, sites, seasons and day-to-day constraints helps keep research connected to what happens in real places.
 
-<div class="draft-callout">
-  <span class="draft-label">Staging preview &middot; details to confirm</span>
-  <p>The visual direction is a mock-up. Specific services, experience, qualifications, location and availability have not been filled in yet, so no gardening offer is being represented as confirmed.</p>
-</div>
+Wheeler Environmental's current public offer is focused on research and sustainability decision support. This page provides context about that practical background; it is not a separate gardening-service menu.
 
-## What this section will cover
-
-* The types of gardens and horticultural work offered
-* How projects are planned and what a visit or engagement involves
-* Service area, availability and the best way to enquire
-
-<figure class="service-detail-image">
-  <img src="{{ '/assets/images/illustration-gardening.svg' | relative_url }}" alt="Illustration of a garden bed, paths and planting" width="520" height="360">
-</figure>
+For more on the route into horticulture and the other experience behind the practice, read [My Story]({{ '/about/' | relative_url }}).

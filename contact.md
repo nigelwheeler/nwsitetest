@@ -6,13 +6,15 @@ subtitle: A good first enquiry starts with the work, place or question you have 
 permalink: /contact/
 ---
 
-This contact page is part of the staging redesign. The public email address and any gardening enquiry details need to be added before the site is launched on the main domain.
+For research or consultancy, it helps to include:
 
-When ready, you will be able to contact Nigel about research and consultancy, professional gardening, or a publication-related enquiry.
+* The question, project or decision you are working on.
+* The organisation, place or sector involved.
+* Any useful timing, information or sources you already have.
 
-For now, a useful enquiry can be framed around what you are trying to do, where the work is based and any timing or information that would help explain it.
+Publications and writing enquiries are welcome too.
 
 <div class="draft-callout">
-  <span class="draft-label">Staging preview &middot; contact details to add</span>
-  <p>Add the preferred business email address and any other contact channel here before launch.</p>
+  <span class="draft-label">Staging preview · contact details to add</span>
+  <p>A public business contact address has not yet been added. The enquiry route will be completed once the preferred contact details are confirmed.</p>
 </div>

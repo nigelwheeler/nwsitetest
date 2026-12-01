@@ -19,6 +19,10 @@ permalink: /services/
     <strong>3. Messy Data &amp; Reporting</strong>
     <span>Clean logs, query tables &amp; check trends</span>
   </a>
+  <a class="fit-pill" href="#sustainability-guidance">
+    <strong>4. Sustainability Decisions</strong>
+    <span>Connect evidence and place to business choices</span>
+  </a>
 </div>
 
 ## 1. Environmental Horticulture Research & Briefs {#research-briefs}
@@ -28,20 +32,20 @@ permalink: /services/
 <div class="decision-box">
   <strong class="decision-label">A good match if you are weighing options—such as:</strong>
   <ul>
-    <li>A nursery, garden, HTA-style business, or sustainability team comparing practical approaches—like peat-free growing media, water or resource efficiency, or biodiversity/pollinator planting—without wading through dense reports alone.</li>
-    <li>Preparing a project proposal, sustainability plan, or internal briefing and wanting organized evidence rather than generic claims.</li>
+    <li>A nursery, garden or other horticultural business comparing practical approaches—like peat-free growing media, water or resource efficiency, or biodiversity and pollinator planting—without wading through dense reports alone.</li>
+    <li>Preparing a project proposal, sustainability plan or briefing and wanting organised evidence rather than generic claims.</li>
   </ul>
   <strong>Not the right match if:</strong> You need formal statutory/legal sign-off or commercial crop agronomy/soil-testing advice.
 </div>
 
 ## 2. Spatial & Record Mapping {#spatial-mapping}
 
-**Deliverable:** Clean GIS maps and organized spatial layers built from your site notes, records, or study areas—optionally paired with static comparative report sections covering context such as population, employment, or change over time.
+**Deliverable:** Clear GIS maps and organised spatial layers based on site notes, records or study areas. Where useful, these can be paired with static comparisons of population, employment or change over time.
 
 <div class="decision-box">
   <strong class="decision-label">A good match if you are working with places—such as:</strong>
   <ul>
-    <li>A garden, trust, or local project with planting zones, features, or records spread across notes, plans, and spreadsheets that needs clear maps to organize work or support funding bids.</li>
+    <li>A garden, trust or local project with planting zones, features or records spread across notes, plans and spreadsheets that needs clear maps to organise work or support funding bids.</li>
     <li>A local initiative or corridor study comparing areas spatially—looking at site context alongside indicators like population, employment, or change over time—before committing time or resources.</li>
   </ul>
   <strong>Not the right match if:</strong> You require a licensed land/boundary survey or live interactive web-GIS hosting.
@@ -59,6 +63,21 @@ permalink: /services/
   </ul>
   <strong>Not the right match if:</strong> You need full-time in-house data engineering or live enterprise software deployment.
 </div>
+
+## 4. Sustainability Guidance for Business Decisions {#sustainability-guidance}
+
+**Deliverable:** A concise, plain-English brief connecting a specific business decision with relevant research, local or regional context, and practical options.
+
+<div class="decision-box">
+  <strong class="decision-label">A good match if you want to:</strong>
+  <ul>
+    <li>Understand how sustainability priorities relate to your business, operations or local area.</li>
+    <li>Compare approaches, explain priorities to colleagues or stakeholders, or make reporting more meaningful.</li>
+  </ul>
+  <strong>Not the right match if:</strong> You need formal certification, a site-level ecological survey, or legal and compliance sign-off.
+</div>
+
+Read more about <a href="{{ '/services/regional-sustainability-context/' | relative_url }}">Sustainability Guidance</a>.
 
 <div class="btn-row">
   <a class="btn btn-accent" href="{{ '/contact/' | relative_url }}">Talk Through Your Situation</a>

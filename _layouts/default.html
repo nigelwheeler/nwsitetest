@@ -5,29 +5,19 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>{% if page.title %}{{ page.title }} | {% endif %}{{ site.title }}</title>
   <meta name="description" content="{{ page.description | default: site.description }}">
-  <meta name="theme-color" content="#183c30">
+  <meta name="theme-color" content="#1b4e39">
   <link rel="canonical" href="{{ page.url | replace: 'index.html', '' | absolute_url }}">
+  <link rel="icon" type="image/svg+xml" href="{{ '/assets/images/wheelerenv_branding_pack/wheelerenv_icon_green.svg' | relative_url }}">
   <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to content</a>
 
-  {% assign uses_environmental_brand = false %}
-  {% if page.url contains '/consultancy' or page.url contains '/services/' or page.url contains '/projects/' %}
-    {% assign uses_environmental_brand = true %}
-  {% endif %}
-
   <header class="site-header">
-    <div class="wrap header-inner{% if uses_environmental_brand %} header-inner-environmental{% endif %}">
-      {% if uses_environmental_brand %}
-        <a class="brand-link" href="{{ '/' | relative_url }}" aria-label="Wheeler Environmental home">
-          <img src="{{ '/assets/images/wheelerenv_branding_pack/wheelerenv_primary.svg' | relative_url }}" alt="" class="brand-logo brand-logo-environmental" width="330" height="90">
-        </a>
-      {% else %}
-        <a class="brand-link" href="{{ '/' | relative_url }}" aria-label="Nigel Wheeler home">
-          <img src="{{ '/assets/images/logo-nigel-wheeler.svg' | relative_url }}" alt="" class="brand-logo" width="420" height="84">
-        </a>
-      {% endif %}
+    <div class="wrap header-inner header-inner-environmental">
+      <a class="brand-link" href="{{ '/' | relative_url }}" aria-label="Wheeler Environmental home">
+        <img src="{{ '/assets/images/wheelerenv_branding_pack/wheelerenv_primary.svg' | relative_url }}" alt="" class="brand-logo brand-logo-environmental" width="330" height="90">
+      </a>
       <nav class="site-nav desktop-nav" aria-label="Main navigation">
         {% include site-nav-links.html %}
       </nav>
@@ -59,17 +49,16 @@
   <footer class="site-footer">
     <div class="wrap footer-inner">
       <div class="footer-brand">
-        <strong>Nigel Wheeler</strong>
-        <span>Independent horticulture, research &amp; analysis</span>
+        <strong>Wheeler Environmental</strong>
+        <span>Horticultural data and research</span>
       </div>
       <div class="footer-links">
         <a href="{{ '/consultancy/' | relative_url }}">Consultancy</a>
-        <a href="{{ '/gardening/' | relative_url }}">Gardening</a>
         <a href="{{ '/publications/' | relative_url }}">Publications</a>
         <a href="{{ '/about/' | relative_url }}">My Story</a>
         <a href="{{ '/contact/' | relative_url }}">Contact</a>
       </div>
-      <small class="footer-note">&copy; {{ site.time | date: "%Y" }} Nigel Wheeler</small>
+      <small class="footer-note">&copy; {{ site.time | date: "%Y" }} Wheeler Environmental · Nigel Wheeler</small>
     </div>
   </footer>
 </body>

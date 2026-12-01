@@ -10,20 +10,21 @@ noindex: true
 
 ## Brand direction
 
-The site uses one consistent, accessible theme rather than a public style toggle. The logo is a scalable SVG interpretation of the supplied Wheeler Environmental mark.
+The whole site uses the Wheeler Environmental identity, including Publications. The logo is a scalable SVG interpretation of the supplied mark. Gardening is presented as practical experience behind the consultancy rather than a separate public service menu.
 
 | Role | Colour |
 | :--- | :--- |
-| Deep forest | `#15362b` |
-| Forest | `#244b3b` |
-| Soft sage | `#dce5d8` |
-| Warm paper | `#f7f6f0` |
-| Main text | `#1d2b24` |
-| Muted text | `#53645a` |
+| Reverse green | `#1b4e39` |
+| Primary green | `#286b50` |
+| Charcoal | `#303c40` |
+| Sage | `#70947a` |
+| Accessible sage text | `#4e7055` |
+| Sage rule | `#90b092` |
+| Warm paper | `#f5f5f0` |
 | Warm accent | `#bd8f55` |
 
 ## Components
 
-Cards, callouts, page headings and buttons use a small set of consistent treatments. Decorative illustrations are original SVG mock-ups; any future photographs or publication covers should represent real work.
+Cards, callouts, page headings and buttons use a small set of consistent treatments. Botanical linework is paired with restrained halo and constellation details; any future photographs or publication covers should represent real work.
 
-The gardening and publications pages currently contain explicit staging copy. Replace it with confirmed details before presenting those sections as live services or published work.
+The Publications page remains in development until actual work is ready to share.
